@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Update npm dependencies
+- Allow esbuild 0.25.5 to run its install script
+
 ## 2026-07-12 1.0.2
 - Update minimum app version to 1.5.7
 - Remove unused import

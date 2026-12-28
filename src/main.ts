@@ -11,6 +11,7 @@ export default class WeeklyNotes extends Plugin {
         this.addCommand({
             id: "create-weekly-note",
             name: "Create weekly note",
+            icon: "calendar-days",
             callback: async () => {
                 await this.createWeeklyNote().catch((e) => {
                     console.error(e);

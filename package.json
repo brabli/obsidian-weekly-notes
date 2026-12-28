@@ -15,12 +15,16 @@
     "license": "0-BSD",
     "devDependencies": {
         "@biomejs/biome": "^2.3.11",
-        "@types/node": "^16.11.6",
+        "@eslint/js": "^9.39.5",
+        "@types/node": "^22.20.8",
         "esbuild": "0.25.5",
-        "globals": "14.0.0",
+        "eslint": "^9.39.5",
+        "eslint-plugin-obsidianmd": "^0.4.2",
+        "globals": "^17.15.1",
         "jiti": "2.6.1",
         "tslib": "2.4.0",
-        "typescript": "^5.8.3"
+        "typescript": "^5.8.3",
+        "typescript-eslint": "^8.78.0"
     },
     "dependencies": {
         "obsidian": "latest"
